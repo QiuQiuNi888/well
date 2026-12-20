@@ -1,0 +1,16 @@
+name = "yehangchuan"
+main = "_worker.js"
+compatibility_date = "2025-05-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "yehangchuan_db"
+database_id = "placeholder"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "placeholder"
+
+[assets]
+directory = "./"
+binding = "ASSETS"
